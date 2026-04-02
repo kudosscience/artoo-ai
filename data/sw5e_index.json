@@ -1,0 +1,9 @@
+{
+  "metadata": {
+    "generated_at": "2026-04-02T12:10:00Z",
+    "generator": "bootstrap",
+    "vector_dimensions": 256,
+    "notes": "Populate with artoo.ingest.build_local_index"
+  },
+  "chunks": []
+}

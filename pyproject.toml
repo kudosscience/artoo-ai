@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=70", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "artoo-ai"
+version = "0.1.0"
+description = "Artoo: SW5e voice assistant"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "litellm>=1.0.0",
+]
+
+[project.scripts]
+artoo = "artoo.main:main"
+artoo-build-index = "artoo.ingest.build_local_index:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
