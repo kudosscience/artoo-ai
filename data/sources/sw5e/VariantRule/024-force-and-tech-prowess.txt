@@ -1,0 +1,6 @@
+Source URL: https://sw5e.com/rules/variantRules/Force%20and%20Tech%20Prowess
+Source Title: Variant Rules
+Source Chapter: Force and Tech Prowess
+Source Endpoint: VariantRule
+
+When you fail an ability check, if you added your proficiency bonus to the check and you did not have advantage or disadvantage, you can spend 1 force or tech point to reroll the die. You can only use this feature once per ability check, and you must use the new roll.

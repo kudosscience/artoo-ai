@@ -15,6 +15,7 @@ dependencies = [
 [project.scripts]
 artoo = "artoo.main:main"
 artoo-build-index = "artoo.ingest.build_local_index:main"
+artoo-fetch-sw5e = "artoo.ingest.fetch_sw5e_rules:main"
 
 [tool.setuptools]
 package-dir = {"" = "src"}

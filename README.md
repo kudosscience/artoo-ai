@@ -31,10 +31,11 @@ python -m artoo.main --mode text
 
 ## Build a Local Index
 
-To build an index from markdown files:
+To fetch SW5e rules pages and build an index with real source URL citations:
 
 ```powershell
-python -m artoo.ingest.build_local_index --input-dir .\rules-markdown --output-path .\data\sw5e_index.json
+python -m artoo.ingest.fetch_sw5e_rules --output-dir .\data\sources\sw5e
+python -m artoo.ingest.build_local_index --input-dir .\data\sources\sw5e --output-path .\data\sw5e_index.json
 ```
 
 ## Design Constraints

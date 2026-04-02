@@ -1,0 +1,558 @@
+{
+  "generated_at": "2026-04-02T12:58:04.283904+00:00",
+  "generator": "artoo.ingest.fetch_sw5e_rules",
+  "api_base_url": "https://sw5eapi.azurewebsites.net",
+  "chapter_count": 88,
+  "datasets": {
+    "PlayerHandbookRule": {
+      "label": "Player's Handbook",
+      "chapter_count": 15
+    },
+    "StarshipRule": {
+      "label": "Starships of the Galaxy",
+      "chapter_count": 13
+    },
+    "WretchedHivesRule": {
+      "label": "Wretched Hives",
+      "chapter_count": 10
+    },
+    "VariantRule": {
+      "label": "Variant Rules",
+      "chapter_count": 40
+    },
+    "ExpandedContent": {
+      "label": "Expanded Content",
+      "chapter_count": 10
+    }
+  },
+  "chapters": [
+    {
+      "dataset_endpoint": "PlayerHandbookRule",
+      "chapter_name": "Whats Different",
+      "source_url": "https://sw5e.com/rules/phb",
+      "source_file": "PlayerHandbookRule/002-whats-different.txt"
+    },
+    {
+      "dataset_endpoint": "PlayerHandbookRule",
+      "chapter_name": "Introduction",
+      "source_url": "https://sw5e.com/rules/phb",
+      "source_file": "PlayerHandbookRule/003-introduction.txt"
+    },
+    {
+      "dataset_endpoint": "PlayerHandbookRule",
+      "chapter_name": "Step-By-Step Characters",
+      "source_url": "https://sw5e.com/rules/phb/stepByStep",
+      "source_file": "PlayerHandbookRule/004-step-by-step-characters.txt"
+    },
+    {
+      "dataset_endpoint": "PlayerHandbookRule",
+      "chapter_name": "Species",
+      "source_url": "https://sw5e.com/rules/phb/species",
+      "source_file": "PlayerHandbookRule/005-species.txt"
+    },
+    {
+      "dataset_endpoint": "PlayerHandbookRule",
+      "chapter_name": "Classes",
+      "source_url": "https://sw5e.com/rules/phb/classes",
+      "source_file": "PlayerHandbookRule/006-classes.txt"
+    },
+    {
+      "dataset_endpoint": "PlayerHandbookRule",
+      "chapter_name": "Personality and Backgrounds",
+      "source_url": "https://sw5e.com/rules/phb",
+      "source_file": "PlayerHandbookRule/007-personality-and-backgrounds.txt"
+    },
+    {
+      "dataset_endpoint": "PlayerHandbookRule",
+      "chapter_name": "Equipment",
+      "source_url": "https://sw5e.com/rules/phb/equipment",
+      "source_file": "PlayerHandbookRule/008-equipment.txt"
+    },
+    {
+      "dataset_endpoint": "PlayerHandbookRule",
+      "chapter_name": "Customization Options",
+      "source_url": "https://sw5e.com/rules/phb/customization",
+      "source_file": "PlayerHandbookRule/009-customization-options.txt"
+    },
+    {
+      "dataset_endpoint": "PlayerHandbookRule",
+      "chapter_name": "Using Ability Scores",
+      "source_url": "https://sw5e.com/rules/phb/abilityScores",
+      "source_file": "PlayerHandbookRule/010-using-ability-scores.txt"
+    },
+    {
+      "dataset_endpoint": "PlayerHandbookRule",
+      "chapter_name": "Adventuring",
+      "source_url": "https://sw5e.com/rules/phb/adventuring",
+      "source_file": "PlayerHandbookRule/011-adventuring.txt"
+    },
+    {
+      "dataset_endpoint": "PlayerHandbookRule",
+      "chapter_name": "Combat",
+      "source_url": "https://sw5e.com/rules/phb/combat",
+      "source_file": "PlayerHandbookRule/012-combat.txt"
+    },
+    {
+      "dataset_endpoint": "PlayerHandbookRule",
+      "chapter_name": "Force- and Tech-casting",
+      "source_url": "https://sw5e.com/rules/phb",
+      "source_file": "PlayerHandbookRule/013-force-and-tech-casting.txt"
+    },
+    {
+      "dataset_endpoint": "PlayerHandbookRule",
+      "chapter_name": "Appendix A: Conditions",
+      "source_url": "https://sw5e.com/rules/phb/conditions",
+      "source_file": "PlayerHandbookRule/014-appendix-a-conditions.txt"
+    },
+    {
+      "dataset_endpoint": "PlayerHandbookRule",
+      "chapter_name": "Appendix B: Recommended Variant Rules",
+      "source_url": "https://sw5e.com/rules/phb/variantRules",
+      "source_file": "PlayerHandbookRule/015-appendix-b-recommended-variant-rules.txt"
+    },
+    {
+      "dataset_endpoint": "PlayerHandbookRule",
+      "chapter_name": "Changelog",
+      "source_url": "https://sw5e.com/rules/phb/changelog",
+      "source_file": "PlayerHandbookRule/016-changelog.txt"
+    },
+    {
+      "dataset_endpoint": "StarshipRule",
+      "chapter_name": "Introduction",
+      "source_url": "https://sw5e.com/rules/sotg",
+      "source_file": "StarshipRule/001-introduction.txt"
+    },
+    {
+      "dataset_endpoint": "StarshipRule",
+      "chapter_name": "Step-By-Step Starships",
+      "source_url": "https://sw5e.com/rules/sotg/stepByStep",
+      "source_file": "StarshipRule/002-step-by-step-starships.txt"
+    },
+    {
+      "dataset_endpoint": "StarshipRule",
+      "chapter_name": "Deployments",
+      "source_url": "https://sw5e.com/rules/sotg/deployments",
+      "source_file": "StarshipRule/003-deployments.txt"
+    },
+    {
+      "dataset_endpoint": "StarshipRule",
+      "chapter_name": "Starships",
+      "source_url": "https://sw5e.com/rules/sotg/starshipSizes",
+      "source_file": "StarshipRule/004-starships.txt"
+    },
+    {
+      "dataset_endpoint": "StarshipRule",
+      "chapter_name": "Modifications",
+      "source_url": "https://sw5e.com/rules/sotg/modifications",
+      "source_file": "StarshipRule/005-modifications.txt"
+    },
+    {
+      "dataset_endpoint": "StarshipRule",
+      "chapter_name": "Equipment",
+      "source_url": "https://sw5e.com/rules/sotg/equipment",
+      "source_file": "StarshipRule/006-equipment.txt"
+    },
+    {
+      "dataset_endpoint": "StarshipRule",
+      "chapter_name": "Customization Options",
+      "source_url": "https://sw5e.com/rules/sotg/customization",
+      "source_file": "StarshipRule/007-customization-options.txt"
+    },
+    {
+      "dataset_endpoint": "StarshipRule",
+      "chapter_name": "Using Ability Scores",
+      "source_url": "https://sw5e.com/rules/sotg/abilityScores",
+      "source_file": "StarshipRule/008-using-ability-scores.txt"
+    },
+    {
+      "dataset_endpoint": "StarshipRule",
+      "chapter_name": "Adventuring",
+      "source_url": "https://sw5e.com/rules/sotg/adventuring",
+      "source_file": "StarshipRule/009-adventuring.txt"
+    },
+    {
+      "dataset_endpoint": "StarshipRule",
+      "chapter_name": "Combat",
+      "source_url": "https://sw5e.com/rules/sotg/combat",
+      "source_file": "StarshipRule/010-combat.txt"
+    },
+    {
+      "dataset_endpoint": "StarshipRule",
+      "chapter_name": "Generating Encounters",
+      "source_url": "https://sw5e.com/rules/sotg/generatingEncounters",
+      "source_file": "StarshipRule/011-generating-encounters.txt"
+    },
+    {
+      "dataset_endpoint": "StarshipRule",
+      "chapter_name": "Appendix A: Conditions",
+      "source_url": "https://sw5e.com/rules/sotg/conditions",
+      "source_file": "StarshipRule/012-appendix-a-conditions.txt"
+    },
+    {
+      "dataset_endpoint": "StarshipRule",
+      "chapter_name": "Changelog",
+      "source_url": "https://sw5e.com/rules/sotg/changelog",
+      "source_file": "StarshipRule/013-changelog.txt"
+    },
+    {
+      "dataset_endpoint": "WretchedHivesRule",
+      "chapter_name": "Introduction",
+      "source_url": "https://sw5e.com/rules/wh",
+      "source_file": "WretchedHivesRule/001-introduction.txt"
+    },
+    {
+      "dataset_endpoint": "WretchedHivesRule",
+      "chapter_name": "Step-By-Step Factions",
+      "source_url": "https://sw5e.com/rules/wh/stepByStepFactions",
+      "source_file": "WretchedHivesRule/002-step-by-step-factions.txt"
+    },
+    {
+      "dataset_endpoint": "WretchedHivesRule",
+      "chapter_name": "Entertainment and Downtime",
+      "source_url": "https://sw5e.com/rules/wh/downtime",
+      "source_file": "WretchedHivesRule/003-entertainment-and-downtime.txt"
+    },
+    {
+      "dataset_endpoint": "WretchedHivesRule",
+      "chapter_name": "Factions and Membership",
+      "source_url": "https://sw5e.com/rules/wh/factionsAndMembership",
+      "source_file": "WretchedHivesRule/004-factions-and-membership.txt"
+    },
+    {
+      "dataset_endpoint": "WretchedHivesRule",
+      "chapter_name": "Using Ability Scores",
+      "source_url": "https://sw5e.com/rules/wh/abilityScores",
+      "source_file": "WretchedHivesRule/005-using-ability-scores.txt"
+    },
+    {
+      "dataset_endpoint": "WretchedHivesRule",
+      "chapter_name": "Equipment",
+      "source_url": "https://sw5e.com/rules/wh/equipment",
+      "source_file": "WretchedHivesRule/006-equipment.txt"
+    },
+    {
+      "dataset_endpoint": "WretchedHivesRule",
+      "chapter_name": "Customization Options",
+      "source_url": "https://sw5e.com/rules/wh/customizationOptions",
+      "source_file": "WretchedHivesRule/007-customization-options.txt"
+    },
+    {
+      "dataset_endpoint": "WretchedHivesRule",
+      "chapter_name": "Enhanced Items",
+      "source_url": "https://sw5e.com/rules/wh/enhancedItems",
+      "source_file": "WretchedHivesRule/008-enhanced-items.txt"
+    },
+    {
+      "dataset_endpoint": "WretchedHivesRule",
+      "chapter_name": "Tool Proficiencies",
+      "source_url": "https://sw5e.com/rules/wh/toolProficiencies",
+      "source_file": "WretchedHivesRule/009-tool-proficiencies.txt"
+    },
+    {
+      "dataset_endpoint": "WretchedHivesRule",
+      "chapter_name": "Changelog",
+      "source_url": "https://sw5e.com/rules/wh/changelog",
+      "source_file": "WretchedHivesRule/010-changelog.txt"
+    },
+    {
+      "dataset_endpoint": "VariantRule",
+      "chapter_name": "Aging",
+      "source_url": "https://sw5e.com/rules/variantRules/Aging",
+      "source_file": "VariantRule/001-aging.txt"
+    },
+    {
+      "dataset_endpoint": "VariantRule",
+      "chapter_name": "Alternate Casting",
+      "source_url": "https://sw5e.com/rules/variantRules/Alternate%20Casting",
+      "source_file": "VariantRule/002-alternate-casting.txt"
+    },
+    {
+      "dataset_endpoint": "VariantRule",
+      "chapter_name": "Alternative Armor",
+      "source_url": "https://sw5e.com/rules/variantRules/Alternative%20Armor",
+      "source_file": "VariantRule/003-alternative-armor.txt"
+    },
+    {
+      "dataset_endpoint": "VariantRule",
+      "chapter_name": "Alternative At-Wills and Extra Attack",
+      "source_url": "https://sw5e.com/rules/variantRules/Alternative%20At-Wills%20and%20Extra%20Attack",
+      "source_file": "VariantRule/004-alternative-at-wills-and-extra-attack.txt"
+    },
+    {
+      "dataset_endpoint": "VariantRule",
+      "chapter_name": "Ammunition Sizes",
+      "source_url": "https://sw5e.com/rules/variantRules/Ammunition%20Sizes",
+      "source_file": "VariantRule/005-ammunition-sizes.txt"
+    },
+    {
+      "dataset_endpoint": "VariantRule",
+      "chapter_name": "ASI and a Feat",
+      "source_url": "https://sw5e.com/rules/variantRules/ASI%20and%20a%20Feat",
+      "source_file": "VariantRule/006-asi-and-a-feat.txt"
+    },
+    {
+      "dataset_endpoint": "VariantRule",
+      "chapter_name": "Bonus Action Consumables",
+      "source_url": "https://sw5e.com/rules/variantRules/Bonus%20Action%20Consumables",
+      "source_file": "VariantRule/007-bonus-action-consumables.txt"
+    },
+    {
+      "dataset_endpoint": "VariantRule",
+      "chapter_name": "Bonus Proficiencies",
+      "source_url": "https://sw5e.com/rules/variantRules/Bonus%20Proficiencies",
+      "source_file": "VariantRule/008-bonus-proficiencies.txt"
+    },
+    {
+      "dataset_endpoint": "VariantRule",
+      "chapter_name": "Called Shots",
+      "source_url": "https://sw5e.com/rules/variantRules/Called%20Shots",
+      "source_file": "VariantRule/009-called-shots.txt"
+    },
+    {
+      "dataset_endpoint": "VariantRule",
+      "chapter_name": "Careful Checks",
+      "source_url": "https://sw5e.com/rules/variantRules/Careful%20Checks",
+      "source_file": "VariantRule/010-careful-checks.txt"
+    },
+    {
+      "dataset_endpoint": "VariantRule",
+      "chapter_name": "Combination Weapons",
+      "source_url": "https://sw5e.com/rules/variantRules/Combination%20Weapons",
+      "source_file": "VariantRule/011-combination-weapons.txt"
+    },
+    {
+      "dataset_endpoint": "VariantRule",
+      "chapter_name": "Compound Advantage",
+      "source_url": "https://sw5e.com/rules/variantRules/Compound%20Advantage",
+      "source_file": "VariantRule/012-compound-advantage.txt"
+    },
+    {
+      "dataset_endpoint": "VariantRule",
+      "chapter_name": "Compound Checks",
+      "source_url": "https://sw5e.com/rules/variantRules/Compound%20Checks",
+      "source_file": "VariantRule/013-compound-checks.txt"
+    },
+    {
+      "dataset_endpoint": "VariantRule",
+      "chapter_name": "Critical Saving Throws",
+      "source_url": "https://sw5e.com/rules/variantRules/Critical%20Saving%20Throws",
+      "source_file": "VariantRule/014-critical-saving-throws.txt"
+    },
+    {
+      "dataset_endpoint": "VariantRule",
+      "chapter_name": "Crueler Criticals",
+      "source_url": "https://sw5e.com/rules/variantRules/Crueler%20Criticals",
+      "source_file": "VariantRule/015-crueler-criticals.txt"
+    },
+    {
+      "dataset_endpoint": "VariantRule",
+      "chapter_name": "Defense Rolls",
+      "source_url": "https://sw5e.com/rules/variantRules/Defense%20Rolls",
+      "source_file": "VariantRule/016-defense-rolls.txt"
+    },
+    {
+      "dataset_endpoint": "VariantRule",
+      "chapter_name": "Destiny",
+      "source_url": "https://sw5e.com/rules/variantRules/Destiny",
+      "source_file": "VariantRule/017-destiny.txt"
+    },
+    {
+      "dataset_endpoint": "VariantRule",
+      "chapter_name": "Dismemberment",
+      "source_url": "https://sw5e.com/rules/variantRules/Dismemberment",
+      "source_file": "VariantRule/018-dismemberment.txt"
+    },
+    {
+      "dataset_endpoint": "VariantRule",
+      "chapter_name": "Dueling",
+      "source_url": "https://sw5e.com/rules/variantRules/Dueling",
+      "source_file": "VariantRule/019-dueling.txt"
+    },
+    {
+      "dataset_endpoint": "VariantRule",
+      "chapter_name": "Elevation",
+      "source_url": "https://sw5e.com/rules/variantRules/Elevation",
+      "source_file": "VariantRule/020-elevation.txt"
+    },
+    {
+      "dataset_endpoint": "VariantRule",
+      "chapter_name": "Exertion",
+      "source_url": "https://sw5e.com/rules/variantRules/Exertion",
+      "source_file": "VariantRule/021-exertion.txt"
+    },
+    {
+      "dataset_endpoint": "VariantRule",
+      "chapter_name": "Flanking",
+      "source_url": "https://sw5e.com/rules/variantRules/Flanking",
+      "source_file": "VariantRule/022-flanking.txt"
+    },
+    {
+      "dataset_endpoint": "VariantRule",
+      "chapter_name": "Force Alignment",
+      "source_url": "https://sw5e.com/rules/variantRules/Force%20Alignment",
+      "source_file": "VariantRule/023-force-alignment.txt"
+    },
+    {
+      "dataset_endpoint": "VariantRule",
+      "chapter_name": "Force and Tech Prowess",
+      "source_url": "https://sw5e.com/rules/variantRules/Force%20and%20Tech%20Prowess",
+      "source_file": "VariantRule/024-force-and-tech-prowess.txt"
+    },
+    {
+      "dataset_endpoint": "VariantRule",
+      "chapter_name": "Force-Bond",
+      "source_url": "https://sw5e.com/rules/variantRules/Force-Bond",
+      "source_file": "VariantRule/025-force-bond.txt"
+    },
+    {
+      "dataset_endpoint": "VariantRule",
+      "chapter_name": "Gestalt and Dichotomous Characters",
+      "source_url": "https://sw5e.com/rules/variantRules/Gestalt%20and%20Dichotomous%20Characters",
+      "source_file": "VariantRule/026-gestalt-and-dichotomous-characters.txt"
+    },
+    {
+      "dataset_endpoint": "VariantRule",
+      "chapter_name": "Hunted",
+      "source_url": "https://sw5e.com/rules/variantRules/Hunted",
+      "source_file": "VariantRule/027-hunted.txt"
+    },
+    {
+      "dataset_endpoint": "VariantRule",
+      "chapter_name": "Invocation Versatility",
+      "source_url": "https://sw5e.com/rules/variantRules/Invocation%20Versatility",
+      "source_file": "VariantRule/028-invocation-versatility.txt"
+    },
+    {
+      "dataset_endpoint": "VariantRule",
+      "chapter_name": "Longer Rests",
+      "source_url": "https://sw5e.com/rules/variantRules/Longer%20Rests",
+      "source_file": "VariantRule/029-longer-rests.txt"
+    },
+    {
+      "dataset_endpoint": "VariantRule",
+      "chapter_name": "Milestone Leveling",
+      "source_url": "https://sw5e.com/rules/variantRules/Milestone%20Leveling",
+      "source_file": "VariantRule/030-milestone-leveling.txt"
+    },
+    {
+      "dataset_endpoint": "VariantRule",
+      "chapter_name": "Overlapping Features",
+      "source_url": "https://sw5e.com/rules/variantRules/Overlapping%20Features",
+      "source_file": "VariantRule/031-overlapping-features.txt"
+    },
+    {
+      "dataset_endpoint": "VariantRule",
+      "chapter_name": "Replacing Powers",
+      "source_url": "https://sw5e.com/rules/variantRules/Replacing%20Powers",
+      "source_file": "VariantRule/032-replacing-powers.txt"
+    },
+    {
+      "dataset_endpoint": "VariantRule",
+      "chapter_name": "Saving Throw Checks",
+      "source_url": "https://sw5e.com/rules/variantRules/Saving%20Throw%20Checks",
+      "source_file": "VariantRule/033-saving-throw-checks.txt"
+    },
+    {
+      "dataset_endpoint": "VariantRule",
+      "chapter_name": "Simplified Forcecasting",
+      "source_url": "https://sw5e.com/rules/variantRules/Simplified%20Forcecasting",
+      "source_file": "VariantRule/034-simplified-forcecasting.txt"
+    },
+    {
+      "dataset_endpoint": "VariantRule",
+      "chapter_name": "Simplified Styles and Masteries",
+      "source_url": "https://sw5e.com/rules/variantRules/Simplified%20Styles%20and%20Masteries",
+      "source_file": "VariantRule/035-simplified-styles-and-masteries.txt"
+    },
+    {
+      "dataset_endpoint": "VariantRule",
+      "chapter_name": "Starship Destiny",
+      "source_url": "https://sw5e.com/rules/variantRules/Starship%20Destiny",
+      "source_file": "VariantRule/036-starship-destiny.txt"
+    },
+    {
+      "dataset_endpoint": "VariantRule",
+      "chapter_name": "Strenuous Combat",
+      "source_url": "https://sw5e.com/rules/variantRules/Strenuous%20Combat",
+      "source_file": "VariantRule/037-strenuous-combat.txt"
+    },
+    {
+      "dataset_endpoint": "VariantRule",
+      "chapter_name": "Tactical Initiative",
+      "source_url": "https://sw5e.com/rules/variantRules/Tactical%20Initiative",
+      "source_file": "VariantRule/038-tactical-initiative.txt"
+    },
+    {
+      "dataset_endpoint": "VariantRule",
+      "chapter_name": "Weapon Sundering",
+      "source_url": "https://sw5e.com/rules/variantRules/Weapon%20Sundering",
+      "source_file": "VariantRule/039-weapon-sundering.txt"
+    },
+    {
+      "dataset_endpoint": "VariantRule",
+      "chapter_name": "Wounds",
+      "source_url": "https://sw5e.com/rules/variantRules/Wounds",
+      "source_file": "VariantRule/040-wounds.txt"
+    },
+    {
+      "dataset_endpoint": "ExpandedContent",
+      "chapter_name": "Archetypes",
+      "source_url": "https://sw5e.com/rules/expandedContent/Archetypes",
+      "source_file": "ExpandedContent/001-archetypes.txt"
+    },
+    {
+      "dataset_endpoint": "ExpandedContent",
+      "chapter_name": "Backgrounds",
+      "source_url": "https://sw5e.com/rules/expandedContent/Backgrounds",
+      "source_file": "ExpandedContent/002-backgrounds.txt"
+    },
+    {
+      "dataset_endpoint": "ExpandedContent",
+      "chapter_name": "Customization Options",
+      "source_url": "https://sw5e.com/rules/expandedContent/Customization%20Options",
+      "source_file": "ExpandedContent/003-customization-options.txt"
+    },
+    {
+      "dataset_endpoint": "ExpandedContent",
+      "chapter_name": "Enhanced Items",
+      "source_url": "https://sw5e.com/rules/expandedContent/Enhanced%20Items",
+      "source_file": "ExpandedContent/004-enhanced-items.txt"
+    },
+    {
+      "dataset_endpoint": "ExpandedContent",
+      "chapter_name": "Equipment",
+      "source_url": "https://sw5e.com/rules/expandedContent/Equipment",
+      "source_file": "ExpandedContent/005-equipment.txt"
+    },
+    {
+      "dataset_endpoint": "ExpandedContent",
+      "chapter_name": "Force Powers",
+      "source_url": "https://sw5e.com/rules/expandedContent/Force%20Powers",
+      "source_file": "ExpandedContent/006-force-powers.txt"
+    },
+    {
+      "dataset_endpoint": "ExpandedContent",
+      "chapter_name": "Maneuvers",
+      "source_url": "https://sw5e.com/rules/expandedContent/Maneuvers",
+      "source_file": "ExpandedContent/007-maneuvers.txt"
+    },
+    {
+      "dataset_endpoint": "ExpandedContent",
+      "chapter_name": "Species",
+      "source_url": "https://sw5e.com/rules/expandedContent/Species",
+      "source_file": "ExpandedContent/008-species.txt"
+    },
+    {
+      "dataset_endpoint": "ExpandedContent",
+      "chapter_name": "Tech Powers",
+      "source_url": "https://sw5e.com/rules/expandedContent/Tech%20Powers",
+      "source_file": "ExpandedContent/009-tech-powers.txt"
+    },
+    {
+      "dataset_endpoint": "ExpandedContent",
+      "chapter_name": "Variant Rules",
+      "source_url": "https://sw5e.com/rules/expandedContent/Variant%20Rules",
+      "source_file": "ExpandedContent/010-variant-rules.txt"
+    }
+  ]
+}

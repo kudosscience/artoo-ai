@@ -1,0 +1,6 @@
+Source URL: https://sw5e.com/rules/variantRules/Milestone%20Leveling
+Source Title: Variant Rules
+Source Chapter: Milestone Leveling
+Source Endpoint: VariantRule
+
+I won't delve too far into this. The simplified version is that instead of receiving experience for every encounter and leveling up at odd times, the GM chooses when they level up. Additionally, there never has the potential to be an experience, and consequently level, disparity between players.

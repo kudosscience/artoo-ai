@@ -10,6 +10,8 @@ from artoo.retrieval.hash_embedding import DEFAULT_VECTOR_DIMENSIONS, hash_embed
 
 DEFAULT_CHUNK_CHAR_LIMIT = 1200
 DEFAULT_MIN_PARAGRAPH_CHARACTERS = 40
+SOURCE_URL_PREFIX = "Source URL:"
+SOURCE_FILE_PATTERNS = ("*.md", "*.txt")
 
 
 def main() -> int:
@@ -61,29 +63,60 @@ def _parse_args() -> argparse.Namespace:
 def _build_chunks_from_directory(
     input_dir: Path, chunk_char_limit: int, vector_dimensions: int
 ) -> list[dict[str, object]]:
-    markdown_paths = sorted(input_dir.rglob("*.md"))
+    source_paths: list[Path] = []
+    for source_glob in SOURCE_FILE_PATTERNS:
+        source_paths.extend(input_dir.rglob(source_glob))
+
+    markdown_paths = sorted(source_paths)
 
     chunks: list[dict[str, object]] = []
     for markdown_path in markdown_paths:
         relative_path = markdown_path.relative_to(input_dir).as_posix()
         document_text = markdown_path.read_text(encoding="utf-8", errors="ignore")
-        paragraphs = _extract_paragraphs(document_text)
+        content_text, source_url = _extract_content_and_source_url(document_text, relative_path)
+        paragraphs = _extract_paragraphs(content_text)
 
         for chunk_index, chunk_text in enumerate(
             _chunk_paragraphs(paragraphs, chunk_char_limit), start=1
         ):
-            citation = f"{relative_path}#chunk-{chunk_index}"
+            citation = f"{source_url}#chunk-{chunk_index}"
             chunks.append(
                 {
                     "chunk_id": f"{relative_path}:{chunk_index}",
                     "text": chunk_text,
                     "citation": citation,
-                    "source_url": f"file://{relative_path}",
+                    "source_url": source_url,
                     "embedding": list(hash_embedding(chunk_text, dimensions=vector_dimensions)),
                 }
             )
 
     return chunks
+
+
+def _extract_content_and_source_url(document_text: str, relative_path: str) -> tuple[str, str]:
+    lines = document_text.splitlines()
+    fallback_source_url = f"file://{relative_path}"
+
+    if not lines:
+        return document_text, fallback_source_url
+
+    first_line = lines[0].strip()
+    if not first_line.startswith(SOURCE_URL_PREFIX):
+        return document_text, fallback_source_url
+
+    parsed_source_url = first_line[len(SOURCE_URL_PREFIX) :].strip() or fallback_source_url
+
+    body_start_index = 1
+    while body_start_index < len(lines):
+        stripped_line = lines[body_start_index].strip()
+        if not stripped_line or stripped_line.startswith("Source "):
+            body_start_index += 1
+            continue
+
+        break
+
+    content_text = "\n".join(lines[body_start_index:])
+    return content_text, parsed_source_url
 
 
 def _extract_paragraphs(document_text: str) -> list[str]:
