@@ -12,6 +12,12 @@ dependencies = [
   "litellm>=1.0.0",
 ]
 
+[project.optional-dependencies]
+voice = [
+  "pvporcupine>=3.0.0",
+  "pyaudio>=0.2.14",
+]
+
 [project.scripts]
 artoo = "artoo.main:main"
 artoo-build-index = "artoo.ingest.build_local_index:main"

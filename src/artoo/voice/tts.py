@@ -2,10 +2,12 @@ from __future__ import annotations
 
 import json
 from typing import Protocol
+from urllib.parse import urlencode
 from urllib import error, request
 
 DEFAULT_ELEVENLABS_MODEL_ID = "eleven_flash_v2_5"
 DEFAULT_ELEVENLABS_API_URL = "https://api.elevenlabs.io/v1/text-to-speech"
+DEFAULT_ELEVENLABS_OUTPUT_FORMAT = "pcm_16000"
 
 
 class TextToSpeech(Protocol):
@@ -19,12 +21,14 @@ class ElevenLabsTextToSpeech:
         api_key: str,
         voice_id: str,
         model_id: str = DEFAULT_ELEVENLABS_MODEL_ID,
+        output_format: str = DEFAULT_ELEVENLABS_OUTPUT_FORMAT,
         api_url: str = DEFAULT_ELEVENLABS_API_URL,
         timeout_seconds: int = 20,
     ):
         self._api_key = api_key
         self._voice_id = voice_id
         self._model_id = model_id
+        self._output_format = output_format
         self._api_url = api_url
         self._timeout_seconds = timeout_seconds
 
@@ -41,14 +45,17 @@ class ElevenLabsTextToSpeech:
             },
         }
 
+        query_string = urlencode({"output_format": self._output_format})
+        synthesis_url = f"{self._api_url}/{self._voice_id}?{query_string}"
+
         http_request = request.Request(
-            url=f"{self._api_url}/{self._voice_id}",
+            url=synthesis_url,
             data=json.dumps(payload).encode("utf-8"),
             method="POST",
             headers={
                 "xi-api-key": self._api_key,
                 "Content-Type": "application/json",
-                "Accept": "audio/mpeg",
+                "Accept": "audio/pcm",
             },
         )
 

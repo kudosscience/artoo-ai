@@ -3,7 +3,7 @@ from __future__ import annotations
 from dataclasses import dataclass
 from typing import Protocol
 
-from artoo.service import ArtooService
+from artoo.models import AssistantReply
 from artoo.voice.stt import SpeechToText
 from artoo.voice.tts import TextToSpeech
 from artoo.voice.wake_word import WakeWordDetector
@@ -11,6 +11,11 @@ from artoo.voice.wake_word import WakeWordDetector
 
 class AudioRecorder(Protocol):
     def record_until_silence(self) -> tuple[bytes, str]:
+        ...
+
+
+class AssistantResponder(Protocol):
+    def answer_question(self, question: str) -> AssistantReply:
         ...
 
 
@@ -27,7 +32,7 @@ class VoicePipeline:
         wake_word_detector: WakeWordDetector,
         recorder: AudioRecorder,
         speech_to_text: SpeechToText,
-        assistant_service: ArtooService,
+        assistant_service: AssistantResponder,
         text_to_speech: TextToSpeech | None = None,
     ):
         self._wake_word_detector = wake_word_detector
